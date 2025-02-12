@@ -18,7 +18,7 @@ After importing the lists from the template files, you will have two SharePoint 
 
 ## Analyze the data
 
-For easier reflection of the data, a View can be created to only show the relevant data and set a filter to show only Status = Done.  
+For easier reflection of the data, a View can be created to only show the relevant data and set a filter to show only **Status = Done**.  
 ![ResultView](https://github.com/user-attachments/assets/6893e3c3-0433-47ba-aa57-26366d848c26)
 
 Here we can see that the first text has a overall sentiment of _**negative**_, and the sentiment score is Positive: 0, Neutral: 0, Negative 1.  
