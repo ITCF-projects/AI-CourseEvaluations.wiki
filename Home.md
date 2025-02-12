@@ -23,3 +23,8 @@ For easier reflection of the data, a View can be created to only show the releva
 
 Here we can see that the first text has a overall sentiment of _**negative**_, and the sentiment score is Positive: 0, Neutral: 0, Negative 1.  
 The second text has a overall sentiment of _**positive**_, and the sentiment score is Positive: 0.55, Neutral: 0.43, Negative 0.02.
+
+## Flowchart 
+
+The basic flow is as seen below, if the setting **UseContentSafety** is **Block**:
+![image](https://github.com/user-attachments/assets/eceba376-3279-4a56-9098-5d99265b4fba)
